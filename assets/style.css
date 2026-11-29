@@ -70,7 +70,7 @@ main {
 .top-bar {
     background-color: var(--bloodred);
     color: white;
-    padding: 0.7rem 0rem;
+    padding: 0.9rem 0rem;
     overflow: hidden;
     text-align: center;
 }
@@ -88,8 +88,8 @@ main {
 
 .scroll-track span {
     white-space: nowrap;
-    font-family: "JMH Typewriter dry", Helvetica, sans-serif;
-    font-size: 1.5rem;
+    font-family: "Arial Rounded Bold", Arial, sans-serif;
+    font-size: 2.5rem;
 }
 
 /* Seamless loop */
@@ -126,11 +126,7 @@ main.hero {
     max-height: 500px;      /* sets desired height */
     width: auto;            /* maintain aspect ratio */
     height: auto;           /* maintain aspect ratio */
-    margin-bottom: 2rem;
-}
-
-.hero-logo-mobile {
-    max-height: 0px;      /* sets desired height */
+    margin-bottom: 3rem;
 }
 
 /* Minimal button style */
@@ -220,8 +216,30 @@ main.hero {
 
 /* === Mobile / small screen tweaks === */
 @media (max-width: 800px) {
-    .hero-content {
-        padding: 1rem;
+
+        /* === Top Bar === */
+    .top-bar {
+        background-color: var(--pdpink);
+        color: white;
+        padding: .8rem 0rem;
+        overflow: hidden;
+        text-align: center;
+        border-bottom: .25rem solid #ff6f98;
+    }
+
+    .scroll-track span {
+        white-space: nowrap;
+        font-family: "Arial Rounded Bold", Arial, sans-serif;
+        font-size: 1.85rem;
+    }
+
+
+    .hero-logo {
+        max-width: 100%;        /* never overflow container */
+        max-height: 400px;      /* sets desired height */
+        width: auto;            /* maintain aspect ratio */
+        height: auto;           /* maintain aspect ratio */
+        margin-bottom: 2rem;
     }
         .hero h1 {
         font-size: 2rem;
@@ -233,9 +251,9 @@ main.hero {
 
     /* Scale down the hero button */
     .hero-button {
-        font-size: 1.5rem;      /* smaller text */
+        font-size: 2.5rem;      /* smaller text */
         padding: 0.5rem 1rem;   /* smaller padding */
-        border-radius: 10px;    /* slightly smaller rounding */
+        border-radius: 15px;    /* slightly smaller rounding */
     }
 
     /* Optional: scale icon proportionally */
