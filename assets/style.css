@@ -113,7 +113,7 @@ main.hero {
 }
 
 .hero-logo {
-    max-width: 80%;        /* never overflow container */
+    max-width: 100%;        /* never overflow container */
     max-height: 500px;      /* sets desired height */
     width: auto;            /* maintain aspect ratio */
     height: auto;           /* maintain aspect ratio */
